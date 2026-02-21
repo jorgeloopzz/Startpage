@@ -2,7 +2,7 @@
     🏡Startpage
 </h1>
 
-- Clone the repository or [download the zip](https://github.com/jorgeloopzz/Startpage/archive/refs/heads/main.zip), extract it, open `index.html` and copy the link in URL bar.
+- Clone the repository or [download the zip](https://codeberg.org/jorgeloopzz/Startpage/archive/main.zip), extract it, open `index.html` and copy the link in URL bar.
 
   - In Firefox based browsers go to `about:preferences#home`, select "Custom URLs" and paste it.
 
@@ -12,5 +12,4 @@
 
 ---
 
-<img src="https://raw.githubusercontent.com/jorgeloopzz/Startpage/main/assets/preview.png">
-
+<img src="assets/preview.png">
