@@ -10,6 +10,8 @@
 
   - For Chrome users check [this](https://support.google.com/chrome/answer/95314?hl=en&co=GENIE.Platform%3DDesktop).
 
+- Icons have been acquired from the next sources: [icons8](https://icons8.com/), [lobehub](https://github.com/lobehub/lobe-icons), [profile-technology-icons](https://github.com/marwin1991/profile-technology-icons)
+
 ---
 
 <img src="assets/preview.png">
