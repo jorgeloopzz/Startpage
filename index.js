@@ -74,4 +74,11 @@ document.addEventListener("DOMContentLoaded", () => {
       "https://microsoftedge.microsoft.com/addons/Microsoft-Edge-Extensions-Home"
     );
   }
+  // Set calendar icon according to month's day
+  const calendarIcon = document.getElementById("calendar");
+  calendarIcon.setAttribute("src",
+	  `https://www.gstatic.com/images/branding/productlogos/calendar_2026_${date.getDate()}/v2/png/calendar_2026_${date.getDate()}_96dp.png`
+  );
 });
+
+
