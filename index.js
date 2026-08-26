@@ -1,7 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
   // Show a greeting
   const greeting = document.querySelector("h1");
-  const time = new Date().getHours();
+  const date = new Date();
+  const time = date.getHours();
   function inRange(number, min, max) {
     return number >= min && number <= max;
   }
@@ -24,7 +25,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Set date
   const dateTxt = document.getElementById("date");
-  const date = new Date();
 
   // Make arrays to set days and months in text
   const days = [
