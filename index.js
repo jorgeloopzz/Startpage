@@ -19,8 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Function to set time
   const timeTxt = document.getElementById("time");
   setInterval(() => {
-    let date = new Date();
-    timeTxt.innerHTML = date.toLocaleTimeString();
+    timeTxt.innerHTML = new Date().toLocaleTimeString();
   }, 1000);
 
   // Set date
