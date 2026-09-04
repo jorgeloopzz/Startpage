@@ -76,8 +76,10 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   // Set calendar icon according to month's day
   const calendarIcon = document.getElementById("calendar");
+  // Format day number to match icon's URL string
+  const day = (date.getDate() < 10) ? "0" + date.getDate() : date.getDate();
   calendarIcon.setAttribute("src",
-	  `https://www.gstatic.com/images/branding/productlogos/calendar_2026_${date.getDate()}/v2/png/calendar_2026_${date.getDate()}_96dp.png`
+	  `https://www.gstatic.com/images/branding/productlogos/calendar_2026_${day}/v2/png/calendar_2026_${day}_96dp.png`
   );
 });
 
